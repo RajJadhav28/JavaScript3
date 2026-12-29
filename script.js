@@ -4,8 +4,11 @@
 // window.console.log("hello2");
 // window.alert("mello");
 // console.dir(document);
-// console.dir(document.body);
+//windows.document//-prints all the html code.
+
+// console.dir(document.body);//-get to know about the properties of document.
 // console.log(document.body);
+// console.log.style.background="green";
 // document.body.childNodes[3].innerText="abcd";
 // console.dir(document.body);
 

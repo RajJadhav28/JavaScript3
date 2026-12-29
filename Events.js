@@ -52,21 +52,21 @@ btn4.addEventListener("click", handler3);
 btn4.addEventListener("click", (evt)=>{
     console.log("button 4 was clicked-handler4");
 });
-btn4.removeEventListener("click",handler3);
+// btn4.removeEventListener("click",handler3);
 
-let modeBtn=document.querySelector("#mode");
-let body=document.querySelector("body");
-let currMode="light";//dark
-modeBtn.addEventListener("click",()=>{
-    // console.log("you are trying to change the mode");
-    if(currMode === "light"){
-        currMode="dark";
-        body.classList.add("dark");
-        body.classList.remove("light");
-    }else{
-        currMode="light";
-        body.classList.add("light");
-        body.classList.remove("dark");
-    }
-    console.log(currMode);
+// let modeBtn=document.querySelector("#mode");
+// let body=document.querySelector("body");
+// let currMode="light";//dark
+// modeBtn.addEventListener("click",()=>{
+//     // console.log("you are trying to change the mode");
+//     if(currMode === "light"){
+//         currMode="dark";
+//         body.classList.add("dark");
+//         body.classList.remove("light");
+//     }else{
+//         currMode="light";
+//         body.classList.add("light");
+//         body.classList.remove("dark");
+//     }
+//     console.log(currMode);
 });
